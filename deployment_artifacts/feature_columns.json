@@ -1,0 +1,17 @@
+[
+  "season",
+  "holiday",
+  "workingday",
+  "weathersit",
+  "hr",
+  "weekday",
+  "temp",
+  "atemp",
+  "hum",
+  "windspeed",
+  "year_feature",
+  "month_feature",
+  "day_of_month",
+  "day_of_week_from_date",
+  "is_weekend"
+]
